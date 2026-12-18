@@ -1,0 +1,67 @@
+series,stat,estimate,se,pvalue
+"Reserves (COFER), reported",Trend 2000–2008,-0.9855094448892543,0.14579063704688347,1.3822228712293479e-11
+"Reserves (COFER), reported",Trend 2009–2015,0.14239513359810707,0.13154511579531095,0.27903870119352925
+"Reserves (COFER), reported",Trend 2016–2021,-0.83866586357708,0.061816213992236475,6.276859438674479e-42
+"Reserves (COFER), reported",Trend 2022–latest,-0.8835053753208151,0.10736705020950753,1.8904833186029612e-16
+"Reserves (COFER), reported",Change in trend 2009,1.1279045784873614,0.21093879064031448,8.93892197156162e-08
+"Reserves (COFER), reported",Jump in level 2009,0.5020452054262918,0.5686608452900344,0.37731449147852614
+"Reserves (COFER), reported",Change in trend 2016,-0.981060997175187,0.1282191250226183,1.9874037428123737e-14
+"Reserves (COFER), reported",Jump in level 2016,1.7368686973013956,0.7118227953198588,0.014686058129062124
+"Reserves (COFER), reported",Change in trend 2022,-0.04483951174373502,0.13475696390398786,0.7393278661232179
+"Reserves (COFER), reported",Jump in level 2022,0.9369893313706807,0.34760661244234925,0.00702735453876338
+"Reserves (COFER), reported",Observations,106.0,,
+"Reserves (COFER), constant exchange rates",Trend 2000–2008,0.0012070227359399777,0.14448302676979172,0.9933344862366205
+"Reserves (COFER), constant exchange rates",Trend 2009–2015,-0.25147809914107955,0.07202824182576688,0.00048052887025743483
+"Reserves (COFER), constant exchange rates",Trend 2016–2021,-0.6962218379622168,0.06254313165886809,8.777724721910566e-29
+"Reserves (COFER), constant exchange rates",Trend 2022–latest,-0.6764276123025014,0.0681823996554548,3.378539411738089e-23
+"Reserves (COFER), constant exchange rates",Change in trend 2009,-0.2526851218770195,0.16344833216460844,0.12211343306478364
+"Reserves (COFER), constant exchange rates",Jump in level 2009,-0.9967020597039769,0.6174618189123567,0.10648574059711008
+"Reserves (COFER), constant exchange rates",Change in trend 2016,-0.44474373882113727,0.09933801629011339,7.56727082830075e-06
+"Reserves (COFER), constant exchange rates",Jump in level 2016,0.35697836209497424,0.40878943447419014,0.3825228433342337
+"Reserves (COFER), constant exchange rates",Change in trend 2022,0.019794225659715448,0.09628989813395905,0.8371275331514798
+"Reserves (COFER), constant exchange rates",Jump in level 2022,-1.4704466412695147,0.2632872827561849,2.3376576665848403e-08
+"Reserves (COFER), constant exchange rates",Observations,106.0,,
+"International debt securities (BIS), reported",Trend 2000–2008,-2.3867017370105525,0.19231355486159,2.29300782518802e-35
+"International debt securities (BIS), reported",Trend 2009–2015,2.0539745208082714,0.25399322972312643,6.128822030938495e-16
+"International debt securities (BIS), reported",Trend 2016–2021,0.3317639117712714,0.11926342038995454,0.0054062631497447545
+"International debt securities (BIS), reported",Trend 2022–latest,-0.6133841802204882,0.11961943150285607,2.931520512753626e-07
+"International debt securities (BIS), reported",Change in trend 2009,4.440676257818824,0.33358104787446224,1.967746768478628e-40
+"International debt securities (BIS), reported",Jump in level 2009,0.40791612864299376,0.9262788392203413,0.6596607715609256
+"International debt securities (BIS), reported",Change in trend 2016,-1.722210609037,0.24731879539615137,3.3186229080301934e-12
+"International debt securities (BIS), reported",Jump in level 2016,2.5767915290728536,1.3398089683154422,0.05444829236083882
+"International debt securities (BIS), reported",Change in trend 2022,-0.9451480919917596,0.173630580837677,5.2260593224055904e-08
+"International debt securities (BIS), reported",Jump in level 2022,1.2030475356691017,0.555243037509055,0.030257400443149417
+"International debt securities (BIS), reported",Observations,106.0,,
+"International debt securities (BIS), constant exchange rates",Trend 2000–2008,-1.3354231549694466,0.08685216756672323,2.378193097494347e-53
+"International debt securities (BIS), constant exchange rates",Trend 2009–2015,1.6033051405676733,0.10876053821970576,3.483933720154246e-49
+"International debt securities (BIS), constant exchange rates",Trend 2016–2021,0.44764645917631785,0.08609423359827591,1.998316757451024e-07
+"International debt securities (BIS), constant exchange rates",Trend 2022–latest,-0.07079341293270214,0.1208540275302179,0.5580259198260465
+"International debt securities (BIS), constant exchange rates",Change in trend 2009,2.93872829553712,0.1455853771850828,1.3102523990126966e-90
+"International debt securities (BIS), constant exchange rates",Jump in level 2009,-1.153426829164999,0.6126966928810889,0.05976255775081584
+"International debt securities (BIS), constant exchange rates",Change in trend 2016,-1.1556586813913554,0.12742290892507252,1.1959361443101568e-19
+"International debt securities (BIS), constant exchange rates",Jump in level 2016,1.0614266342736185,0.5883599373692874,0.07122456419075356
+"International debt securities (BIS), constant exchange rates",Change in trend 2022,-0.51843987210902,0.13951294399037406,0.00020234550862824262
+"International debt securities (BIS), constant exchange rates",Jump in level 2022,-1.39544011359866,0.44528799131123215,0.0017256290721755555
+"International debt securities (BIS), constant exchange rates",Observations,106.0,,
+"Cross-border bank claims (BIS LBS), reported",Trend 2000–2008,-0.6378195426533688,0.15767395888810054,5.228294043658281e-05
+"Cross-border bank claims (BIS LBS), reported",Trend 2009–2015,0.8272841651253795,0.15526785681986957,9.924021305385038e-08
+"Cross-border bank claims (BIS LBS), reported",Trend 2016–2021,-1.0761389925441749,0.14666042614373795,2.1741971324544062e-13
+"Cross-border bank claims (BIS LBS), reported",Trend 2022–latest,-0.32733478265267313,0.07109777208042185,4.144345377525599e-06
+"Cross-border bank claims (BIS LBS), reported",Change in trend 2009,1.4651037077787483,0.21916200081171774,2.3088340320937333e-11
+"Cross-border bank claims (BIS LBS), reported",Jump in level 2009,1.8083634959865158,0.9507780848758928,0.057173412611077966
+"Cross-border bank claims (BIS LBS), reported",Change in trend 2016,-1.9034231576695544,0.20517768524346028,1.7439902157330197e-20
+"Cross-border bank claims (BIS LBS), reported",Jump in level 2016,2.323374196358798,0.9823308538679967,0.018022057347262616
+"Cross-border bank claims (BIS LBS), reported",Change in trend 2022,0.7488042098915018,0.1734474653810182,1.5803411879083046e-05
+"Cross-border bank claims (BIS LBS), reported",Jump in level 2022,1.825918116369678,0.45948583883697736,7.072637184528994e-05
+"Cross-border bank claims (BIS LBS), reported",Observations,106.0,,
+"Cross-border bank claims (BIS LBS), constant exchange rates",Trend 2000–2008,0.4521257398956313,0.06552569661569127,5.201129286915231e-12
+"Cross-border bank claims (BIS LBS), constant exchange rates",Trend 2009–2015,0.28313805961763655,0.09542227676963556,0.003005143383658087
+"Cross-border bank claims (BIS LBS), constant exchange rates",Trend 2016–2021,-0.9704330941175658,0.1113143366868905,2.832778717206363e-18
+"Cross-border bank claims (BIS LBS), constant exchange rates",Trend 2022–latest,0.05284822961385088,0.08185196284082227,0.5185020139071688
+"Cross-border bank claims (BIS LBS), constant exchange rates",Change in trend 2009,-0.16898768027799477,0.12587705280351116,0.1794397559507276
+"Cross-border bank claims (BIS LBS), constant exchange rates",Jump in level 2009,0.5783892540299407,0.6256683021052764,0.3552602307553987
+"Cross-border bank claims (BIS LBS), constant exchange rates",Change in trend 2016,-1.2535711537352023,0.1478860874571273,2.318711870596923e-17
+"Cross-border bank claims (BIS LBS), constant exchange rates",Jump in level 2016,1.1820250913078505,0.49983578043355675,0.018038500629194498
+"Cross-border bank claims (BIS LBS), constant exchange rates",Change in trend 2022,1.0232813237314167,0.1692881749396447,1.4977003916126967e-09
+"Cross-border bank claims (BIS LBS), constant exchange rates",Jump in level 2022,-0.43545553010287286,0.36378510616454957,0.23130145688991588
+"Cross-border bank claims (BIS LBS), constant exchange rates",Observations,106.0,,

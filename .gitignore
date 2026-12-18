@@ -1,0 +1,44 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# macOS
+.DS_Store
+
+# Data (downloaded by 01_download.py)
+data/
+
+# LaTeX build files
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.toc
+*.lof
+*.lot
+*.synctex.gz
+*.fdb_latexmk
+*.fls
+
+# SWIFT extraction (swift/): downloaded reports, OCR and scan state are not in git;
+# the reports can be downloaded again from the Internet Archive (swift/res_names.txt)
+swift/raw_pdfs/
+swift/work/
+swift/todo.txt
+swift/todo_ordered.txt
+swift/all.txt
+swift/dl.txt
+swift/en.txt
+swift/res_pdf.txt
+swift/found_to_download.tsv
+swift/swift_rankings.csv
+swift/.done_ids
+swift/.done

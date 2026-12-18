@@ -1,0 +1,35 @@
+R2 SWIFT: USD share of global payments (monthly), trend model with breaks 2016, 2022 and a
+separate level and trend for SWIFT method period C (from Jul 2023); Newey-West SE, 12 lags
+Months: 2014-01-2026-09, N = 147
+
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                      y   R-squared:                       0.897
+Model:                            OLS   Adj. R-squared:                  0.892
+Method:                 Least Squares   F-statistic:                     191.2
+Date:                Tue, 24 Nov 2026   Prob (F-statistic):           4.65e-68
+Time:                        12:49:55   Log-Likelihood:                -233.61
+No. Observations:                 147   AIC:                             483.2
+Df Residuals:                     139   BIC:                             507.1
+Df Model:                           7                                         
+Covariance Type:                  HAC                                         
+==============================================================================
+                 coef    std err          z      P>|z|      [0.025      0.975]
+------------------------------------------------------------------------------
+const         45.0284      0.822     54.760      0.000      43.417      46.640
+t              2.0132      0.693      2.904      0.004       0.655       3.372
+c1            -3.7681      1.107     -3.405      0.001      -5.937      -1.599
+d1            -2.3533      0.665     -3.542      0.000      -3.656      -1.051
+c2             1.3500      0.693      1.948      0.051      -0.009       2.709
+d2             1.4786      0.777      1.904      0.057      -0.044       3.001
+cC             4.2651      0.872      4.891      0.000       2.556       5.974
+dC             0.0305      0.770      0.040      0.968      -1.478       1.539
+==============================================================================
+Omnibus:                        3.759   Durbin-Watson:                   0.904
+Prob(Omnibus):                  0.153   Jarque-Bera (JB):                3.425
+Skew:                           0.253   Prob(JB):                        0.180
+Kurtosis:                       3.551   Cond. No.                         142.
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity and autocorrelation robust (HAC) using 12 lags and without small sample correction

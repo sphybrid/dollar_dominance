@@ -1,0 +1,152 @@
+R4: dGoldShare_i = a + b1 GeoDist_i + b2 Alliance_i + b3 BRICS_i + b4 Reserves/GDP_i + u_i; HC1 SE
+Gold at a constant price of USD 1,820 per ounce (median implied price, end-2021). End year 2025; countries without 2025 data use 2024: BIH, ETH, GIN, GNQ, LBN, LKA, MOZ, OMN, PRY, RUS, SLE, SSD, UGA
+
+=== (1) 2021–2025: Change in gold share (pp)
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:           d_gold_share   R-squared:                       0.036
+Model:                            OLS   Adj. R-squared:                  0.004
+Method:                 Least Squares   F-statistic:                     1.249
+Date:                Tue, 24 Nov 2026   Prob (F-statistic):              0.294
+Time:                        12:50:11   Log-Likelihood:                -387.90
+No. Observations:                 125   AIC:                             785.8
+Df Residuals:                     120   BIC:                             800.0
+Df Model:                           4                                         
+Covariance Type:                  HC1                                         
+==============================================================================
+                 coef    std err          z      P>|z|      [0.025      0.975]
+------------------------------------------------------------------------------
+const         -2.1497      1.598     -1.345      0.179      -5.283       0.983
+geo_dist       1.0109      0.815      1.240      0.215      -0.587       2.609
+alliance      -0.2257      0.627     -0.360      0.719      -1.455       1.003
+brics          0.2811      1.334      0.211      0.833      -2.333       2.895
+res_gdp        0.0180      0.023      0.789      0.430      -0.027       0.063
+==============================================================================
+Omnibus:                      113.725   Durbin-Watson:                   1.870
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):             1641.441
+Skew:                           3.042   Prob(JB):                         0.00
+Kurtosis:                      19.678   Cond. No.                         218.
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity robust (HC1)
+
+=== (2) without Russia and China: Change in gold share (pp)
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:           d_gold_share   R-squared:                       0.036
+Model:                            OLS   Adj. R-squared:                  0.003
+Method:                 Least Squares   F-statistic:                     1.018
+Date:                Tue, 24 Nov 2026   Prob (F-statistic):              0.401
+Time:                        12:50:11   Log-Likelihood:                -382.58
+No. Observations:                 123   AIC:                             775.2
+Df Residuals:                     118   BIC:                             789.2
+Df Model:                           4                                         
+Covariance Type:                  HC1                                         
+==============================================================================
+                 coef    std err          z      P>|z|      [0.025      0.975]
+------------------------------------------------------------------------------
+const         -2.2207      1.605     -1.384      0.166      -5.366       0.925
+geo_dist       1.0415      0.820      1.270      0.204      -0.566       2.649
+alliance      -0.1973      0.627     -0.315      0.753      -1.426       1.032
+brics          0.0593      1.502      0.039      0.969      -2.885       3.004
+res_gdp        0.0176      0.023      0.767      0.443      -0.027       0.063
+==============================================================================
+Omnibus:                      111.574   Durbin-Watson:                   1.859
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):             1565.298
+Skew:                           3.022   Prob(JB):                         0.00
+Kurtosis:                      19.398   Cond. No.                         218.
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity robust (HC1)
+
+=== (3) placebo 2016–2020: Change in gold share (pp)
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:           d_gold_share   R-squared:                       0.043
+Model:                            OLS   Adj. R-squared:                  0.013
+Method:                 Least Squares   F-statistic:                     2.620
+Date:                Tue, 24 Nov 2026   Prob (F-statistic):             0.0379
+Time:                        12:50:11   Log-Likelihood:                -460.28
+No. Observations:                 133   AIC:                             930.6
+Df Residuals:                     128   BIC:                             945.0
+Df Model:                           4                                         
+Covariance Type:                  HC1                                         
+==============================================================================
+                 coef    std err          z      P>|z|      [0.025      0.975]
+------------------------------------------------------------------------------
+const         -5.7303      1.686     -3.398      0.001      -9.036      -2.425
+geo_dist       1.6766      0.719      2.330      0.020       0.267       3.087
+alliance       0.5233      1.080      0.485      0.628      -1.594       2.640
+brics         -0.8724      1.288     -0.677      0.498      -3.398       1.653
+res_gdp        0.0439      0.026      1.696      0.090      -0.007       0.095
+==============================================================================
+Omnibus:                       89.093   Durbin-Watson:                   1.972
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):             1782.153
+Skew:                          -1.826   Prob(JB):                         0.00
+Kurtosis:                      20.557   Cond. No.                         153.
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity robust (HC1)
+
+=== (4) purchases 2021–2025: Net gold purchases (% of reserves)
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:               gold_buy   R-squared:                       0.013
+Model:                            OLS   Adj. R-squared:                 -0.020
+Method:                 Least Squares   F-statistic:                    0.3770
+Date:                Tue, 24 Nov 2026   Prob (F-statistic):              0.825
+Time:                        12:50:11   Log-Likelihood:                -421.74
+No. Observations:                 125   AIC:                             853.5
+Df Residuals:                     120   BIC:                             867.6
+Df Model:                           4                                         
+Covariance Type:                  HC1                                         
+==============================================================================
+                 coef    std err          z      P>|z|      [0.025      0.975]
+------------------------------------------------------------------------------
+const         -0.8441      1.947     -0.434      0.665      -4.660       2.971
+geo_dist       1.0553      1.144      0.923      0.356      -1.187       3.297
+alliance      -0.3311      0.585     -0.566      0.572      -1.478       0.816
+brics         -0.7907      1.516     -0.521      0.602      -3.763       2.182
+res_gdp       -0.0052      0.010     -0.535      0.592      -0.024       0.014
+==============================================================================
+Omnibus:                      216.273   Durbin-Watson:                   1.934
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):            23695.103
+Skew:                           7.384   Prob(JB):                         0.00
+Kurtosis:                      68.813   Cond. No.                         218.
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity robust (HC1)
+
+=== (5) purchases, placebo 2016–2020: Net gold purchases (% of reserves)
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:               gold_buy   R-squared:                       0.015
+Model:                            OLS   Adj. R-squared:                 -0.016
+Method:                 Least Squares   F-statistic:                    0.6695
+Date:                Tue, 24 Nov 2026   Prob (F-statistic):              0.614
+Time:                        12:50:11   Log-Likelihood:                -431.86
+No. Observations:                 133   AIC:                             873.7
+Df Residuals:                     128   BIC:                             888.2
+Df Model:                           4                                         
+Covariance Type:                  HC1                                         
+==============================================================================
+                 coef    std err          z      P>|z|      [0.025      0.975]
+------------------------------------------------------------------------------
+const          1.2604      0.909      1.386      0.166      -0.522       3.043
+geo_dist       0.3851      0.492      0.782      0.434      -0.580       1.350
+alliance      -1.1582      0.806     -1.437      0.151      -2.738       0.421
+brics         -0.3458      1.477     -0.234      0.815      -3.241       2.549
+res_gdp       -0.0097      0.017     -0.564      0.573      -0.043       0.024
+==============================================================================
+Omnibus:                       98.746   Durbin-Watson:                   1.937
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):              764.960
+Skew:                           2.601   Prob(JB):                    7.78e-167
+Kurtosis:                      13.535   Cond. No.                         153.
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity robust (HC1)

@@ -1,0 +1,18 @@
+,Logit (AME) excl. euro area,LPM excl. euro area,Logit (AME) incl. euro area,LPM incl. euro area
+Trade share with China (pp),0.9,0.93,0.64,0.48
+"p-value, Trade share with China (pp)",0.04,0.1,0.21,0.41
+Trade share with the US (pp),-0.51,-0.29,-0.76,-0.5
+"p-value, Trade share with the US (pp)",0.05,0.13,0.0,0.01
+Asia (dummy),7.68,11.02,5.33,6.61
+"p-value, Asia (dummy)",0.21,0.2,0.44,0.44
+UN voting distance to China,1.62,5.3,12.28,16.35
+"p-value, UN voting distance to China",0.8,0.43,0.06,0.02
+log GDP (USD),9.42,9.03,9.39,9.58
+"p-value, log GDP (USD)",0.0,0.0,0.0,0.0
++10 pp trade with China (10 × ME),8.97,9.34,6.44,4.8
++10 pp trade with China (exact),9.63,9.34,6.6,4.8
++1 SD trade share with China,5.44,5.66,3.8,2.83
++1 SD UN voting distance to China,0.91,2.99,7.56,10.06
+Observations,148.0,148.0,168.0,168.0
+Countries with a swap line,40.0,40.0,60.0,60.0
+Pseudo R² / R²,0.29,0.29,0.33,0.35

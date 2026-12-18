@@ -1,0 +1,18 @@
+,(1) Industry total,(2) + oil price,(3) Manufactured goods
+β0 (quarter t),-0.26,-0.14,-0.21
+SE β0,0.1,0.06,0.09
+β1 (quarter t−1),-0.24,-0.28,-0.26
+SE β1,0.07,0.07,0.07
+β2 (quarter t−2),-0.07,-0.04,-0.05
+SE β2,0.06,0.05,0.05
+β3 (quarter t−3),-0.1,-0.0,-0.08
+SE β3,0.07,0.04,0.05
+β4 (quarter t−4),-0.17,-0.12,-0.14
+SE β4,0.06,0.04,0.05
+Brent oil price (USD),,0.07,
+SE oil,,0.01,
+"Pass-through after one year, Σβ",-0.83,-0.59,-0.74
+SE Σβ,0.22,0.13,0.18
+Effect of a 10% appreciation (%),-8.26,-5.91,-7.35
+R²,0.27,0.6,0.31
+Observations (quarters),92.0,92.0,92.0

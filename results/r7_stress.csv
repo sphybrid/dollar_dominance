@@ -1,0 +1,7 @@
+,Lehman 2008,Covid-19 2020,US tariffs 2025
+VIX on day 0,25.66,17.08,21.51
+VIX peak (days 1-250),80.86,82.69,52.33
+Days with VIX > 30 (days 1-250),188.0,85.0,14.0
+Financial stress index before day 0,2.0102,-0.4338,-0.6173
+"Financial stress index, peak (52 weeks)",9.6827,5.6396,0.5809
+Weeks with financial stress index > 0 (52 weeks),52.0,24.0,2.0

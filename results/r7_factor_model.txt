@@ -1,0 +1,83 @@
+=== Lehman 2008 (estimation days -530..-31: 500 days, 2006-08-31 to 2008-07-31)
+                                 OLS Regression Results                                
+=======================================================================================
+Dep. Variable:                      r   R-squared (uncentered):                   0.009
+Model:                            OLS   Adj. R-squared (uncentered):              0.005
+Method:                 Least Squares   F-statistic:                              2.302
+Date:                Tue, 15 Dec 2026   Prob (F-statistic):                       0.101
+Time:                        20:24:14   Log-Likelihood:                          16.144
+No. Observations:                 500   AIC:                                     -28.29
+Df Residuals:                     498   BIC:                                     -19.86
+Df Model:                           2                                                  
+Covariance Type:            nonrobust                                                  
+==============================================================================
+                 coef    std err          t      P>|t|      [0.025      0.975]
+------------------------------------------------------------------------------
+dVIX           0.0004      0.008      0.053      0.958      -0.016       0.017
+dDGS2          0.0030      0.002      1.910      0.057   -8.66e-05       0.006
+==============================================================================
+Omnibus:                       16.265   Durbin-Watson:                   1.921
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):               34.751
+Skew:                           0.081   Prob(JB):                     2.84e-08
+Kurtosis:                       4.281   Cond. No.                         5.98
+==============================================================================
+
+Notes:
+[1] R² is computed without centering (uncentered) since the model does not contain a constant.
+[2] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+
+=== Covid-19 2020 (estimation days -530..-31: 500 days, 2018-01-02 to 2020-01-07)
+                                 OLS Regression Results                                
+=======================================================================================
+Dep. Variable:                      r   R-squared (uncentered):                   0.053
+Model:                            OLS   Adj. R-squared (uncentered):              0.049
+Method:                 Least Squares   F-statistic:                              14.01
+Date:                Tue, 15 Dec 2026   Prob (F-statistic):                    1.20e-06
+Time:                        20:24:14   Log-Likelihood:                         -3.9301
+No. Observations:                 500   AIC:                                      11.86
+Df Residuals:                     498   BIC:                                      20.29
+Df Model:                           2                                                  
+Covariance Type:            nonrobust                                                  
+==============================================================================
+                 coef    std err          t      P>|t|      [0.025      0.975]
+------------------------------------------------------------------------------
+dVIX           0.0309      0.007      4.670      0.000       0.018       0.044
+dDGS2         -0.0019      0.003     -0.599      0.550      -0.008       0.004
+==============================================================================
+Omnibus:                        7.734   Durbin-Watson:                   1.912
+Prob(Omnibus):                  0.021   Jarque-Bera (JB):               11.501
+Skew:                          -0.067   Prob(JB):                      0.00318
+Kurtosis:                       3.731   Cond. No.                         2.38
+==============================================================================
+
+Notes:
+[1] R² is computed without centering (uncentered) since the model does not contain a constant.
+[2] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+
+=== US tariffs 2025 (estimation days -530..-31: 500 days, 2023-02-17 to 2025-02-18)
+                                 OLS Regression Results                                
+=======================================================================================
+Dep. Variable:                      r   R-squared (uncentered):                   0.124
+Model:                            OLS   Adj. R-squared (uncentered):              0.120
+Method:                 Least Squares   F-statistic:                              35.20
+Date:                Tue, 15 Dec 2026   Prob (F-statistic):                    5.01e-15
+Time:                        20:24:14   Log-Likelihood:                         -78.839
+No. Observations:                 500   AIC:                                      161.7
+Df Residuals:                     498   BIC:                                      170.1
+Df Model:                           2                                                  
+Covariance Type:            nonrobust                                                  
+==============================================================================
+                 coef    std err          t      P>|t|      [0.025      0.975]
+------------------------------------------------------------------------------
+dVIX           0.0464      0.009      5.402      0.000       0.030       0.063
+dDGS2          0.0116      0.002      7.113      0.000       0.008       0.015
+==============================================================================
+Omnibus:                       16.879   Durbin-Watson:                   2.166
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):               38.342
+Skew:                           0.011   Prob(JB):                     4.72e-09
+Kurtosis:                       4.356   Cond. No.                         5.33
+==============================================================================
+
+Notes:
+[1] R² is computed without centering (uncentered) since the model does not contain a constant.
+[2] Standard Errors assume that the covariance matrix of the errors is correctly specified.
